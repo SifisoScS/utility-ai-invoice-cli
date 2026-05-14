@@ -1,0 +1,8 @@
+{
+  "system": "ai-invoice",
+  "role": "utility",
+  "related": [
+    "core-ai-invoice",
+    "module-ai-invoice-api"
+  ]
+}
